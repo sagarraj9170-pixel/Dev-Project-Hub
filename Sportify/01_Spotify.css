@@ -46,4 +46,16 @@ a{
 }
 .nav-option{
     line-height: 2.5rem;
+    opacity: 0.7;
+    padding:0.5rem ;
 }
+.nav-option:hover{
+    opacity: 1;
+}
+.nav-option i{
+    font-size: 1.25rem;
+}
+ .nav-option a{
+    font-size: 1rem;
+    margin-left: 1rem ;
+ }
