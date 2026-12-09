@@ -9,6 +9,7 @@ body{
 .main{
     display: flex;
     height: 100vh;
+    padding: 0.5rem;
 }
 
 .sidebar{
@@ -88,4 +89,17 @@ a{
  }
  .icons i:hover{
     opacity: 1;
+ }
+ .box{
+    background-color:#3f2f2f;
+    height: 8rem;
+    border-radius: 0.75rem;
+
+ }
+ .box-p1{
+ font-size: 1rem;
+ }
+ .box-p2{
+    font-size: 0.75rem;
+    opacity: 0.75;
  }
