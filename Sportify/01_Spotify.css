@@ -13,9 +13,10 @@ body{
 }
 
 .sidebar{
-    background-color:green;
+    background-color:black;
     width: 350px;
     border-radius: 1rem;/* =16px*/
+    margin-right:0.5rem ;
 }
 
 .main-content{
