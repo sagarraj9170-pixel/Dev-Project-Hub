@@ -220,7 +220,7 @@ a{
     width: 70%;
     appearance: none;
     background-color: transparent;
-    cursor: pointer;/* for quirkmode.org for playback-bar*/
+    cursor: pointer;/* for .org for playback-bar*/
  }
  .progress-bar::-webkit-slider-runnable-track{
     background-color: #ddd;
